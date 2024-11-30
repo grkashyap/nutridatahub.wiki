@@ -1,0 +1,1 @@
+Data Powered by [Open Food Fact](https://world.openfoodfacts.org/data)
